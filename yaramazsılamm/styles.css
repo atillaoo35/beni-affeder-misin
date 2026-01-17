@@ -1,0 +1,81 @@
+/* Genel ayarlar */
+body {
+  margin: 0;
+  padding: 0;
+  background: #F5C1D1; /* toz pembe arkaplan */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow: hidden;
+}
+
+/* Ortadaki kutu */
+.container {
+  text-align: center;
+  margin-top: 100px;
+}
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2.5rem;
+  color: #d63384;
+  margin-bottom: 30px;
+}
+
+/* Butonlar */
+.buttons button {
+  background: #ff69b4;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 10px;
+  transition: 0.3s;
+}
+
+.buttons button:hover {
+  background: #ff85c1;
+}
+
+/* Gizli alan */
+.hidden { display: none; }
+
+#cevapYazi {
+  font-size: 2rem;
+  color: #d63384;
+  margin-top: 20px;
+}
+
+#kedi {
+  width: 250px;
+  margin-top: 20px;
+}
+
+/* Uçan kalpler */
+.heart {
+  position: fixed;
+  width: 20px;
+  height: 20px;
+  background-color: #ff69b4;
+  transform: rotate(45deg);
+  opacity: 0.8;
+  animation: floatUp 6s infinite;
+}
+
+.heart::before,
+.heart::after {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background-color: #ff69b4;
+  border-radius: 50%;
+}
+
+.heart::before { top: -10px; left: 0; }
+.heart::after { left: -10px; top: 0; }
+
+@keyframes floatUp {
+  0% { transform: translateY(0) rotate(45deg); opacity: 0.8; }
+  100% { transform: translateY(-100vh) rotate(45deg); opacity: 0; }
+}
